@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fluorescence Image Analysis Toolkit</title>
+<meta name="description" content="Widefield and confocal fluorescence analysis: background, shading and bleach correction, segmentation, colocalisation, FRAP, calcium imaging, deconvolution, self-supervised denoising, spectral unmixing, FRET and FLIM.">
+<link rel="icon" href="static/icon.svg">
+<link rel="stylesheet" href="static/style.css">
+<link rel="stylesheet" href="static/style_app.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="top">
+  <a class="brand" href="#/"><span class="mark"></span>FLUOR</a>
+  <nav class="groups">
+    <a href="#/tools" data-nav="tools">Tools</a>
+    <a href="#/workflows" data-nav="workflows">Workflows</a>
+    <a href="#/glossary" data-nav="glossary">Glossary</a>
+    <details><summary>Docs</summary><div class="menu">
+      <a href="#/readme" data-nav="readme">README</a>
+      <a href="#/usage" data-nav="usage">Usage guide</a>
+      <a href="#/methods" data-nav="methods">Methods and validation</a>
+      <a href="#/about" data-nav="about">About</a>
+    </div></details>
+  </nav>
+  <div class="right"><a class="small mute" href="https://github.com/gddickinson/fluorescence-toolkit" target="_blank" rel="noopener">GitHub</a></div>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="foot">Fluorescence Image Analysis Toolkit · <a href="https://github.com/gddickinson/fluorescence-toolkit">source on GitHub</a> · <span id="mode"></span></footer>
+<script type="module" src="static/main.js"></script>
+</body>
+</html>
