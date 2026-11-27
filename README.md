@@ -149,7 +149,7 @@ caveats in [docs/methods.md](docs/methods.md).
 | ca_traces | active cells found; dF/F correlation with truth | 10/10; r = 0.991 (0.941 without neuropil correction) |
 | ca_events | precision / recall / F1; onset error | 1.00 / 0.85 / 0.92; 52 ms median at 10 Hz |
 | ca_spikes | spike-train correlation (50 ms smoothing); spike count | 0.988; 336 inferred vs 349 true |
-| deconv | bead FWHM; dip between two beads 300 nm apart | 332 to 156 nm; 0.01 to 0.35 |
+| deconv | bead FWHM; dip between two beads 300 nm apart | 332 to 156 nm; 0.01 to 0.35 (0.16-0.51 over noise draws) |
 | denoise | PSNR; self-supervised vs oracle parameter | 18.2 to 28.5 dB; same parameter as the oracle |
 | unmix | correlation with true abundance (3 dyes) | 0.989 (0.829 using each dye's peak channel) |
 | fret | per-cell E mean absolute error | 0.002 (d and a estimated from controls) |

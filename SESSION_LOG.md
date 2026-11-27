@@ -1,5 +1,10 @@
 # Session log
 
+## 2026-11-27: deconvolution test made noise-robust
+- CI failed on a different CPU: same seed, but last-bit differences changed the Poisson noise draw and the bead-pair
+  dip fell to 0.14 (local 0.35). Over 30 draws at 50 photons the dip is 0.16-0.51 (10-90 %), lowest 0.06; the test now
+  uses the median of 5 draws, and the help, methods and README state the spread.
+
 ## 2026-11-27: start/stop scripts
 - `./start.sh`, `./stop.sh` and `./app.sh start|stop|status|restart` (background server, `.run/` pid/port/log,
   first start creates `.venv` if no Python has the requirements). Checked: start, already-running, custom port,

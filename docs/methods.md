@@ -177,7 +177,8 @@ images add aberrations, out-of-focus light, non-uniform labelling and motion, so
   oversampled) or Gaussian sigma = 0.21 lambda/NA.
 - **Validation.** Beads, filaments and a ring, Airy PSF (NA 1.0, 600 nm, 50 nm px), ~50 photons peak, background 10;
   automatic background 9.4. 50 iterations: bead FWHM 332 to 156 nm; two beads 300 nm apart (dip 0.01 in the noise-free
-  blurred image) show a 0.35 dip; relative error vs the (infinitely sharp) truth 0.58. The error is still
+  blurred image) show a 0.35 dip (this noise draw; over 30 draws 0.16-0.51 for 10-90 %, median 0.39, lowest 0.06,
+  and 0.41-0.57 at 150 photons, so the dip is noise-limited at 50 photons); relative error vs the (infinitely sharp) truth 0.58. The error is still
   decreasing at 150 iterations for this sparse scene (FWHM 138 nm, dip 0.63, error 0.53), so the demo does not show
   semi-convergence at the default background. TV (0.005) smooths noise but raises the error here (0.62; FWHM 171 nm);
   it helps extended, piecewise-smooth objects more than beads. With a 2x too-low background estimate (5th percentile of the raw image) the

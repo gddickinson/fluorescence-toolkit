@@ -122,7 +122,9 @@ out-of-focus light needs a 3-D PSF and stack. Intensities after deconvolution ar
 not per pixel.
 
 **On the demo data.** Beads, filaments, a ring and a bead pair 300 nm apart blurred by an Airy PSF (NA 1.0, 600 nm,
-50 nm pixels) with Poisson noise (about 50 photons at the brightest point); the truth is known. On this sparse,
+50 nm pixels) with Poisson noise (about 50 photons at the brightest point); the truth is known. The dip between the
+two beads depends strongly on the noise: over 30 noise draws it ranged 0.16-0.51 (10-90 %, median 0.39, lowest 0.06),
+so one image at this light level may show little dip (at 150 photons: 0.41-0.57). On this sparse,
 bead-dominated scene TV regularisation lowers the noise but does not lower the error against the truth: it helps
 most on extended, piecewise-smooth structures.""",
     input_kind="image", run=_dc_run, demo=_dc_demo,
