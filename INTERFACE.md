@@ -10,6 +10,7 @@
 | `docs/methods.md` | Per tool: algorithm, assumptions, validation as measured, references |
 | `docs/img/` | Screenshots used in the README (`scripts/screenshots.py --shots`) |
 | `run_web.py` | Start the web app on http://127.0.0.1:8270 |
+| `app.sh`, `start.sh`, `stop.sh` | Start/stop the web app in the background (`./app.sh start\|stop\|status\|restart [--port N] [--open]`; pid, port and log in `.run/`, git-ignored); first start creates `.venv` if needed |
 | `requirements*.txt`, `pyproject.toml` | Pinned dependencies; ruff (line length 120) and pytest settings |
 
 ## Package `fluorkit/` (framework)
