@@ -6,6 +6,7 @@
   uses the median of 5 draws, and the help, methods and README state the spread.
 
 ## 2026-11-27: start/stop scripts
+- `Start.command` / `Stop.command`: double-click in Finder (macOS); tested through `open` (Terminal), first run built `.venv`.
 - `./start.sh`, `./stop.sh` and `./app.sh start|stop|status|restart` (background server, `.run/` pid/port/log,
   first start creates `.venv` if no Python has the requirements). Checked: start, already-running, custom port,
   port held by another program (refuses, never stops it), stopping a server started outside the script, fresh `.venv`.
